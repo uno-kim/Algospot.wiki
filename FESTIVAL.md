@@ -48,3 +48,5 @@ https://algospot.com/judge/submission/detail/486001
 다음에는 L+1 개를 처음부터 끝까지 이동하면서 합중에 제일 작은 값을 찾은 후에, 마지막에 L+1 개로 나누어 주고,
 이런 방식으로 개선을 하게 되면 나누는 작업을 N^2 번 수행하는 것이 아닌, N 번만 수행하게 되어서 속도가 12ms 로 단축된다.
 https://algospot.com/judge/submission/detail/486009
+
+코딩을 오랜만에 하다보니, 자잘한 계산 실수를 하는 경우가 있었다.
