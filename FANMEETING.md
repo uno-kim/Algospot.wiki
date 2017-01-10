@@ -54,6 +54,15 @@ MMFFFFFMFFFMFFFFFFMFFFMFFFFMFMMFFFFFFF
 
 풀이
 
-1. 완전탐색부터 시작
+[완전탐색 변형]
+https://algospot.com/judge/submission/detail/488642
+
+우선 최대답은 fanLen - memLen + 1 이 된다.
+그리고 멤버중에 M 이 한명도 없거나, 팬중에 M 이 한명도 없으면 곧바로 최대 답을 리턴한다.
+
+이제 팬을 0 번 index 부터 fanLen - menLen 인덱스까지 순차적으로 돌아가면서 비교를 하는데,
+멤버중 남자의 개수만큼 내부에서 루프를 돌면서, 멤버중 남자  index 만큼 더한 값을 비교해서
+fan[f + memMaleArr[m]] == 'M' 일 경우는 멤버와 팬이 모두 남자이므로 답에서 1을 빼는 식으로 계산하면 5500 ms 걸린다.
+
 
 
