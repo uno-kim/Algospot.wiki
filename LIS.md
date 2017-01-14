@@ -45,4 +45,26 @@
 ***
 
 
-풀이1. 완전탐색 (N^2)
+풀이1. DP (N^2) 수행시간 16ms
+https://algospot.com/judge/submission/detail/489679
+
+// S[start] 에서 시작하는 증가 부분 수열 중 최대 길이
+int lis(int start)
+{
+    int& ret = cache[start];
+    if (ret != -1) return ret;
+    ret = 1;
+    for (int next = start + 1; next <= N; ++next)
+        if(S[start] < S[next])
+            ret = max(ret, lis(next) + 1);
+    return ret;
+}
+S[0] = -(무한) 또는 0 으로 설정하여 계산하고, lis(0) - 1 을 리턴하면 됨
+
+***
+
+풀이2. 수행시간 4ms
+https://algospot.com/judge/submission/detail/489692
+
+C[i] = 지금까지 만든 부분 배열이 갖는 길이 i인 증가 부분 수열 중 최소의 마지막 값으로 정의
+
