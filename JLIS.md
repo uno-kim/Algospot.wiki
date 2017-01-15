@@ -67,3 +67,8 @@ int jlis(int a, int b)
 jlis(a, b) 내부에서 다음 값은 jlis(nextA, b) 또는 jlis(a, nextB) 값 일 텐데,
 nextA 값은 A[a] 와 B[b] 보다 더 큰 A[nextA] 값이어야 하고,
 nextB 값은 A[a] 와 B[b] 보다 더 큰 B[nextB] 값이어야 한다.
+
+
+답안은
+https://algospot.com/judge/submission/detail/489851
+를 참조하도록.
