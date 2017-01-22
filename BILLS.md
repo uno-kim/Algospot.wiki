@@ -22,9 +22,11 @@ C≤1,000
 
 K×N≤231−1
 
+
 출력
 
 For each test case, print the maximum amount of money Mr.R can get.
+
 
 예제 입력
 
