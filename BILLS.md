@@ -15,9 +15,13 @@ So, how much money can Mr.R can get at most by selling all of the cabbages?
 The first line of the input file will contain the number of test cases, C. Each line consists of two integers, N and K.
 
 C≤1,000
+
 1≤N≤100,000,000
+
 1≤K≤100,000,000
+
 K×N≤231−1
+
 출력
 
 For each test case, print the maximum amount of money Mr.R can get.
